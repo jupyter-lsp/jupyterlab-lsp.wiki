@@ -9,3 +9,6 @@ Some useful resources/related work:
 What we can learn from other extensions:
 - [Checklist for react components](https://github.com/jupyterlab/jupyterlab-commenting/issues/53)
 - should we [disable lockfiles](https://github.com/jupyterlab/jupyterlab-commenting/pull/45)?
+
+Loosely related:
+- https://github.com/bollwyvl/ipython-notebook-navigator
